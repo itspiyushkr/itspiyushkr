@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="38%" align="center" valign="middle" bgcolor="#0d1117">
-      <img src="./ascii_portrait.jpg" alt="ascii_portrait.png" width="100%" />
+     <img src="./ascii_portrait.png" alt="Piyush Kumar ASCII Portrait" width="100%" />
     </td>
     <td width="62%" valign="top" bgcolor="#0d1117">
 <pre>
