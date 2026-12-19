@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas, &#39;Courier New&#39;, monospace" width="985px" height="530px" font-size="15px">
+  <style>
+    .key {fill: #ffa657;}
+    .value {fill: #a5d6ff;}
+    .addColor {fill: #3fb950;}
+    .delColor {fill: #f85149;}
+    .cc {fill: #616e7f;}
+    text, tspan {white-space: pre;}
+  </style>
+  <rect width="985px" height="530px" fill="#0d1117" rx="15" stroke="#30363d" stroke-width="1" />
+
+  
+  
+
+  
+  <text x="405" y="55" fill="#c9d1d9">
+    <tspan x="405" y="55" fill="#58a6ff" font-weight="bold">piyush@itspiyushkr</tspan>
+    <tspan x="405" y="75" class="cc">----------------------------------------------</tspan>
+    <tspan x="405" y="100" class="key">OS:</tspan><tspan class="cc"> ........................ </tspan><tspan class="value">Windows 11, Ubuntu Linux, Android</tspan>
+    <tspan x="405" y="124" class="key">Host:</tspan><tspan class="cc"> ...................... </tspan><tspan class="value">UIT, Burdwan University (CSE)</tspan>
+    <tspan x="405" y="148" class="key">Kernel:</tspan><tspan class="cc"> .................... </tspan><tspan class="value">Web Dev, Open Source Contributor</tspan>
+    <tspan x="405" y="172" class="key">IDE:</tspan><tspan class="cc"> ....................... </tspan><tspan class="value">VS Code, Git, GCC, Vim</tspan>
+
+    <tspan x="405" y="210" class="key">Languages.Programming:</tspan><tspan class="cc"> ..... </tspan><tspan class="value">C, Python, JS, HTML5, CSS3</tspan>
+    <tspan x="405" y="234" class="key">Languages.Real:</tspan><tspan class="cc"> ............ </tspan><tspan class="value">English, Hindi, Bengali</tspan>
+
+    <tspan x="405" y="272" class="key">Hobbies.Software:</tspan><tspan class="cc"> .......... </tspan><tspan class="value">Web Dev, Open Source, Linux Rice</tspan>
+    <tspan x="405" y="296" class="key">Hobbies.Hardware:</tspan><tspan class="cc"> .......... </tspan><tspan class="value">PC Building, Hardware Tinkering</tspan>
+
+    <tspan x="405" y="335" fill="#c9d1d9">- Contact ------------------------------------</tspan>
+    <tspan x="405" y="360" class="key">LinkedIn:</tspan><tspan class="cc"> .................. </tspan><tspan class="value">linkedin.com/in/ipiyushkumar</tspan>
+    <tspan x="405" y="384" class="key">GitHub:</tspan><tspan class="cc"> .................... </tspan><tspan class="value">github.com/itspiyushkr</tspan>
+
+    <tspan x="405" y="423" fill="#c9d1d9">- GitHub Stats -------------------------------</tspan>
+    <tspan x="405" y="448" class="key">Programs:</tspan><tspan class="cc"> .................. </tspan><tspan class="value">GSSoC '25/'26, CWoC</tspan>
+    <tspan x="405" y="472" class="key">Portfolio:</tspan><tspan class="cc"> ................. </tspan><tspan class="value">itspiyushkr.github.io/Portfolio</tspan>
+  </text>
+</svg>
