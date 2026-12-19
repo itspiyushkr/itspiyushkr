@@ -4,7 +4,7 @@
       <img src="./ascii_portrait.png" alt="Piyush Kumar ASCII Portrait" width="100%" />
     </td>
     <td width="62%" valign="top" bgcolor="#0d1117">
-      <pre>
+<pre>
 <b>piyush@itspiyushkr</b>
 ----------------------------------------------
 <b>OS:</b> ..................... Windows 11, Ubuntu Linux, Android
@@ -18,14 +18,14 @@
 <b>Hobbies.Software:</b> ....... Web Dev, Open Source, Linux Rice
 <b>Hobbies.Hardware:</b> ....... PC Building, Hardware Tinkering
 
-- Contact ------------------------------------
+<b>[ Contact ]</b> ----------------------------------
 <b>LinkedIn:</b> ............... linkedin.com/in/ipiyushkumar
 <b>GitHub:</b> ................. github.com/itspiyushkr
 
-- GitHub Stats -------------------------------
+<b>[ GitHub Stats ]</b> -----------------------------
 <b>Programs:</b> ............... GSSoC '25/'26, CWoC
 <b>Portfolio:</b> .............. itspiyushkr.github.io/Portfolio
-      </pre>
+</pre>
     </td>
   </tr>
 </table>
