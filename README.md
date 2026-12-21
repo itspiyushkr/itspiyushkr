@@ -10,7 +10,7 @@
 <b>OS:</b> ..................... Windows 11, Ubuntu Linux, Android
 <b>Host:</b> ................... UIT, Burdwan University (CSE)
 <b>Kernel:</b> ................. Web Dev, Open Source Contributor
-<b>IDE:</b> .................... VS Code, Git, GCC, Vim
+<b>IDE:</b> .................... VS Code, Git, GCC
 
 <b>Languages.Programming:</b> .. C, Python, JS, HTML5, CSS3
 <b>Languages.Real:</b> ......... English, Hindi, Bengali
